@@ -4,9 +4,9 @@
 
 INCO is a free, rules-first, source-governed professional service for supply-chain and logistics professionals, entrepreneurs, and individual importers. It identifies missing information, operational risks, required confirmations, and practical next steps before a shipment plan is relied upon.
 
-Approved public route: `https://mostafagad.net/inco`
+Public routes: [English](https://moustafagad.com/inco/) · [العربية](https://moustafagad.com/ar/inco/)
 
-> Public repository note: the product architecture and release package are maintained here, but production deployment is not declared live until deployment and live-route verification are completed.
+> **Production checkpoint (23 December 2026):** owner-authorized release on Hostinger, verified from the server and owner preview. Exact exported runtime: [`releases/production-20261223/`](releases/production-20261223/). This snapshot is not a claim that the older source build reproduces it.
 
 ## Founder and Positioning
 
@@ -61,16 +61,16 @@ Controlled states include:
 
 ## Approved Public Runtime
 
-The approved V1 public release is a static browser deployment under MostafaGad.net:
+The approved V1 public release is a static browser deployment under moustafagad.com:
 
 ```text
-mostafagad.net/inco
+moustafagad.com/inco/ and /ar/inco/
   -> index.html + styles.css + app.js
   -> engine.js deterministic browser bundle
   -> same-origin governed JSON knowledge packs
 ```
 
-The browser UI does not require Node.js, Docker, a database, Redis, Qdrant, or an AI provider at public runtime.
+The browser UI does not require Node.js, a database, Redis, Qdrant, or an AI provider. Hosting uses an isolated static Nginx container behind the parent site's Caddy gateway.
 
 ## Development and Test Tooling
 
@@ -97,18 +97,9 @@ GitHub Actions is configured to publish the governed static release artifact whe
 
 ## Deployment
 
-The approved deployment target for V1 is:
+The current release is served by an independent static Nginx gateway on Hostinger VPS, routed through Caddy for `/inco/` and `/ar/inco/`. The parent site retains its separate upstream. Legacy product aliases are configured to redirect permanently.
 
-```text
-public_html/inco
-```
-
-Deployment and live-route verification are separate release steps. This repository does not declare the production route live merely because a build artifact exists.
-
-See:
-
-- `docs/ADR_007_STATIC_BROWSER_DEPLOYMENT_ON_NEOM.md`
-- `docs/NEOM_STATIC_DEPLOYMENT_RUNBOOK_v1.0.md`
+Use the exact files in `releases/production-20261223/` as the recovery baseline. The previous Neom runbook and `dist-public/` source build are historical/development references until reconciled against this deployed bilingual artifact. Do not deploy an older build as a substitute.
 
 ## Knowledge Governance
 
@@ -116,15 +107,9 @@ The static build is intended to export only explicitly approved public JSON pack
 
 No dataset implies live route, schedule, capacity, price, cut-off, acceptance, clearance, permit, or authority approval.
 
-## MyGPT Boundary
+## Conversational assistant boundary
 
-The approved INCO Assistant on ChatGPT may explain deterministic results, ask for material missing facts, and create checklists, but it cannot override the website engine.
-
-Approved MyGPT URL:
-
-`https://chatgpt.com/g/g-6a66319a00a48191a0601bc4039fb159-inco`
-
-The website link is not considered live until final coded alignment and production verification are complete. The website must not transfer shipment values, result content, query parameters, personal data, confidential data, or browser-storage values to MyGPT.
+As of 23 December 2026, the old Custom GPT link and companion section have been removed from both production pages by owner approval after the link became unavailable. The deterministic browser engine remains independent. No replacement plugin is active; any future conversational integration is a separate decision. No shipment or confidential data may be sent automatically to an external assistant.
 
 ## Privacy and Legal Status
 

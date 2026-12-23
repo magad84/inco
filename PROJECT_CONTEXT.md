@@ -1,5 +1,9 @@
 # INCO Project Context
 
+## Owner decision update — 2026-12-23
+
+Current public canonical domain is `moustafagad.com` (EN `/inco/`, AR `/ar/inco/`). The prior `.net` / Neom deployment references below are historical. Owner authorized production cutover and removal of the unavailable Custom GPT companion from both language pages. No replacement plugin is active; the independent deterministic engine and all existing privacy, free-service and source-governance boundaries remain unchanged. See `CURRENT_STATE.md` and the exact release snapshot for current implementation evidence. Historical MyGPT approvals below do not authorize reactivating the retired link.
+
 **Status:** PRODUCT / BUSINESS KNOWLEDGE SOURCE OF TRUTH  
 **Owner:** Mostafa Gad  
 **Repository:** `magad84/inco`  
