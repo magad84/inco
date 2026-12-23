@@ -1,0 +1,9 @@
+{
+  "service": "INCO",
+  "deployment": "static-browser",
+  "routes": [
+    "/inco/",
+    "/ar/inco/"
+  ],
+  "generatedAt": "2026-08-22T18:34:47.418Z"
+}

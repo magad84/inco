@@ -1,5 +1,16 @@
 # INCO Current State
 
+## Current production checkpoint — 2026-12-23
+
+- **Actual:** owner-authorized production deployment via isolated Hostinger static Nginx gateway/Caddy. Public routes: `https://moustafagad.com/inco/` and `https://moustafagad.com/ar/inco/`.
+- **Actual:** owner preview confirmed bilingual pages and tested functionality; retired GPT link returned 404 and its section was removed from both pages on owner approval. No engine or knowledge pack changes were made in this cutover.
+- **Evidence:** terminal deployment reported success; served HTML matched staged files, JS/CSS and knowledge assets returned successfully, MG home/CAP/robots/sitemap stayed unchanged, both sitemap entries present. Legacy redirects configured; independent external status checks not performed.
+- **Recovery:** exact exported production bundle is recorded in `releases/production-20261223/` (22 files); archive SHA-256 `88767bdeeeac724374bf2e025b250ea20fe32f569ab9a5fab9ced4764b9cacf4`. Keep the runtime intact. The older source/UAT build is not established as byte-equivalent; provenance and reproducibility remain open.
+- **Legal:** English/Arabic parent Terms and Privacy links reachable at deployment preflight; no final INCO legal or hosting-log/analytics sign-off inferred. Figma parity not independently verified.
+- **Next:** reconcile source/build pipeline against the snapshot, then verify external legacy redirects and MG discovery links. No replacement GPT/plugin, new customer data flows or changed product scope approved.
+
+The August state below is retained as historical evidence; this checkpoint supersedes its old domain, deployment status and GPT link availability statements.
+
 **Date:** 2026-08-16  
 **Phase:** PUBLIC REPOSITORY READINESS COMPLETE / V1.1 DESIGN INTEGRATION POLISH OWNER APPROVED / PRODUCTION DEPLOYMENT STILL SEPARATE  
 **Product Owner:** Mostafa Gad  
